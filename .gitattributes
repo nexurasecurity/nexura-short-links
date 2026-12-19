@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+
+# Development files that do not belong in a release archive.
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/phpcs.xml export-ignore

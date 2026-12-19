@@ -1,0 +1,1275 @@
+# Copyright (C) 2026 Nexura Security
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Nexura Short Links 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nexura-short-links\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-19T16:16:30+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Domain: nexura-short-links\n"
+
+#. Plugin Name of the plugin
+#: nexura-short-links.php
+msgid "Nexura Short Links – URL Shortener, Redirects, QR Codes & Link Analytics"
+msgstr ""
+
+#. Description of the plugin
+#: nexura-short-links.php
+msgid "Free URL shortener for WordPress: branded short links, 301/302/307 redirects, QR codes, link cloaking, UTM tags and click analytics."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:105
+#: includes/Admin/class-admin-menu.php:2226
+msgid "Nexura Short Links"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:106
+#: includes/Admin/class-admin-menu.php:2808
+msgid "Short Links"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:115
+msgid "All Links"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:116
+#: includes/Admin/class-admin-menu.php:659
+#: includes/Admin/class-admin-menu.php:700
+#: includes/Admin/class-admin-menu.php:1433
+#: includes/Admin/class-admin-menu.php:2437
+msgid "Links"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:123
+#: includes/Admin/class-admin-menu.php:124
+msgid "Dashboard"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:131
+#: includes/Admin/class-admin-menu.php:132
+#: includes/Admin/class-admin-menu.php:747
+#: includes/Admin/class-admin-menu.php:1490
+#: includes/Admin/class-admin-menu.php:1683
+#: includes/Admin/class-links-list-table.php:34
+msgid "Groups"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:139
+#: includes/Admin/class-admin-menu.php:140
+#: includes/Admin/class-admin-menu.php:1782
+msgid "Tools"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:147
+#: includes/Admin/class-admin-menu.php:148
+msgid "Import"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:155
+#: includes/Admin/class-admin-menu.php:156
+msgid "Resources"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:163
+#: includes/Admin/class-admin-menu.php:164
+#: includes/Admin/class-admin-menu.php:2429
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:609
+msgid "Link data have been saved successfully!"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:620
+msgid "Link data updated successfully!"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:631
+msgid "Link successfully deleted."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:641
+msgid "Statistics successfully reset for the link."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:651
+msgid "The link could not be saved. Please check the target URL and try again."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:663
+msgid "Add New"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:667
+#: includes/Admin/class-admin-menu.php:1820
+msgid "Import Links"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:703
+msgid "New Link"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:713
+#: includes/Admin/class-admin-menu.php:1448
+#: includes/Admin/class-links-list-table.php:31
+msgid "Title"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:719
+#: includes/Admin/class-admin-menu.php:1455
+msgid "Target URL"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:725
+#: includes/Admin/class-admin-menu.php:1462
+msgid "Short URL"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:735
+#: includes/Admin/class-admin-menu.php:1473
+#: includes/Admin/class-admin-menu.php:2518
+msgid "Redirection"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:762
+#: includes/Admin/class-admin-menu.php:1504
+msgid "Select a Group"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:777
+#: includes/Admin/class-admin-menu.php:1520
+msgid "No Follow"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:786
+#: includes/Admin/class-admin-menu.php:1530
+#: includes/Admin/class-admin-menu.php:2565
+msgid "Sponsored"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:795
+#: includes/Admin/class-admin-menu.php:1540
+#: includes/Admin/class-admin-menu.php:2576
+msgid "Parameter Forwarding"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:804
+#: includes/Admin/class-admin-menu.php:1550
+#: includes/Admin/class-admin-menu.php:2587
+msgid "Tracking"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:813
+#: includes/Admin/class-admin-menu.php:1560
+msgid "Dynamic Redirection (Traffic Routing)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:825
+#: includes/Admin/class-admin-menu.php:1597
+msgid "UTM Parameters"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:836
+#: includes/Admin/class-admin-menu.php:1613
+msgid "Custom Domain"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:838
+#: includes/Admin/class-admin-menu.php:1616
+msgid "Leave empty for default"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:843
+#: includes/Admin/class-admin-menu.php:1620
+msgid "Expiration Date"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:849
+#: includes/Admin/class-admin-menu.php:1627
+msgid "Password Protection"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:857
+#: includes/Admin/class-admin-menu.php:1638
+msgid "Enter your password"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:864
+#: includes/Admin/class-admin-menu.php:1645
+msgid "Notes"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:870
+msgid "Save Link"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:872
+#: includes/Admin/class-admin-menu.php:1656
+#: includes/Admin/class-admin-menu.php:1764
+msgid "Cancel"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:891
+msgid "Search Links"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:907
+#: includes/Admin/class-admin-menu.php:1654
+#: includes/Admin/class-links-list-table.php:61
+#: includes/Admin/class-links-list-table.php:87
+msgid "QR Code"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:918
+msgid "Download PNG"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:921
+msgid "Close"
+msgstr ""
+
+#. translators: %s: Link title or slug
+#: includes/Admin/class-admin-menu.php:1127
+#, php-format
+msgid "Analytics for Link: %s"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1135
+msgid "View All Links"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1144
+msgid "Total Links"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1150
+msgid "Total Groups"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1156
+#: includes/Admin/class-email-digest.php:277
+msgid "Total Clicks"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1162
+#: includes/Admin/class-email-digest.php:283
+msgid "Unique Clicks"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1168
+msgid "Total vs Unique Clicks"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1176
+msgid "Top Locations"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1196
+msgid "Referrers"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1218
+msgid "Top Devices"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1238
+msgid "Top Browsers"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1258
+msgid "Top Platforms"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1279
+msgid "Clicks Details"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1426
+msgid "Link not found."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1436
+msgid "Edit Link"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1652
+msgid "Update Link"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1690
+msgid "Group added successfully!"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1699
+msgid "Group deleted successfully."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1708
+msgid "Group updated successfully!"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1717
+msgid "Search Groups"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1738
+msgid "Edit Group"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1738
+msgid "Add New Group"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1752
+#: includes/Admin/class-groups-list-table.php:29
+msgid "Name"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1757
+#: includes/Admin/class-groups-list-table.php:30
+msgid "Description"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1762
+msgid "Update"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1762
+msgid "Add Group"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1787
+msgid "Export CSV"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1795
+msgid "Export Links to CSV"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1798
+msgid "Download a backup of all your short links in CSV format."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1805
+msgid "Download CSV"
+msgstr ""
+
+#. translators: %d: Number of links
+#: includes/Admin/class-admin-menu.php:1833
+#, php-format
+msgid "Successfully imported %d links!"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1845
+msgid "Failed to import CSV file. Please try again."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1850
+msgid "Import Links from CSV"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1851
+msgid "Download Sample CSV"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1854
+msgid "Upload a CSV file to bulk-import short links. Row 1 must be the header row. Columns must appear in this exact order:"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1861
+msgid "Column"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1862
+msgid "Required"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1863
+msgid "Example"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1869
+msgid "No (leave blank)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1870
+msgid "No (auto-generated)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1871
+msgid "Yes"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1872
+#: includes/Admin/class-admin-menu.php:1880
+#: includes/Admin/class-admin-menu.php:1881
+#: includes/Admin/class-admin-menu.php:1882
+#: includes/Admin/class-admin-menu.php:1884
+#: includes/Admin/class-admin-menu.php:1885
+#: includes/Admin/class-admin-menu.php:1886
+#: includes/Admin/class-admin-menu.php:1887
+#: includes/Admin/class-admin-menu.php:1888
+#: includes/Admin/class-admin-menu.php:1889
+msgid "No"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1873
+msgid "No (default: 307)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1874
+#: includes/Admin/class-admin-menu.php:1876
+#: includes/Admin/class-admin-menu.php:1877
+#: includes/Admin/class-admin-menu.php:1878
+#: includes/Admin/class-admin-menu.php:1879
+msgid "No (default: 0)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1875
+msgid "No (default: active)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1883
+msgid "No (default: now)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1890
+msgid "No (JSON, as exported)"
+msgstr ""
+
+#. translators: %s: Maximum upload size, e.g. 2 MB
+#: includes/Admin/class-admin-menu.php:1915
+#, php-format
+msgid "Maximum file size: %s. Only .csv files are accepted."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1918
+msgid "Import CSV"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1971
+msgid "Resources & Help"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1972
+msgid "Everything you need to get the most out of Nexura Short Links."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1978
+msgid "Creating Links"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1979
+msgid "Analytics"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1980
+msgid "Traffic Routing"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1981
+msgid "Cloaking"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1982
+msgid "Retargeting"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1983
+msgid "Password & Expiry"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1984
+msgid "UTM Builder"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1985
+#: includes/Admin/class-admin-menu.php:2824
+msgid "QR Codes"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1986
+msgid "CSV Import/Export"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:1987
+msgid "Email Digest"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2007
+msgid "Complete User Guide"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2015
+msgid "1. Getting Started — Creating Short Links"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2018
+msgid "Go to Short Links → Links and click \"Add New\". Enter your destination URL. You can set a custom slug (e.g. /go/promo) or let the plugin generate a random one. Choose your redirect type:"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2021
+msgid "Permanent redirect (best for SEO, link juice passes through)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2022
+msgid "Temporary redirect (good for A/B testing or time-limited campaigns)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2023
+msgid "Cloak"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2023
+msgid "Loads destination in a full-screen iframe. Your URL stays in the address bar."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2024
+msgid "Meta-Refresh"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2024
+msgid "Shows an intermediate HTML page that instantly redirects. Required for retargeting pixels."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2032
+msgid "2. Click Analytics & Reporting"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2035
+msgid "Enable \"Tracking\" on a link to record every click. View detailed reports from the Dashboard or by clicking \"Statistics\" on any link row. Reports include:"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2038
+msgid "Total vs. Unique clicks (by IP)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2039
+msgid "Browser, OS, and Device breakdown (Desktop / Mobile / Tablet)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2040
+msgid "Top referrers and country of origin"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2041
+msgid "Bots are automatically excluded from analytics"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2044
+msgid "To anonymise click data for GDPR compliance, go to Settings → General → Anonymise Clicks Data."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2052
+msgid "3. Traffic Routing (Country & Device)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2055
+msgid "Send visitors to different URLs based on their country or device. In the link editor, add routing rules under \"Traffic Routing\". Examples:"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2058
+msgid "Country: BD → send to your Bengali landing page"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2059
+msgid "Device: Mobile → send to your App Store / Play Store link"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2062
+msgid "Country detection uses ip-api.com with a 24-hour cache per IP. Cloudflare users get instant detection via the CF-IPCountry header (zero API calls)."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2070
+msgid "4. Cloaking & Meta-Refresh"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2073
+msgid "Cloak:"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2073
+msgid "Loads destination inside a full-screen iframe. Your short URL stays visible in the browser address bar — great for affiliate links."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2074
+msgid "Meta-Refresh:"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2074
+msgid "Shows an intermediate HTML page that fires tracking pixels before sending the visitor onwards. Required if you use Retargeting."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2082
+msgid "5. Retargeting Pixels (Facebook & Google Analytics)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2085
+msgid "Go to Settings → Display and enter your Facebook Pixel ID or Google Analytics Measurement ID (G-XXXXXXXXXX)."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2086
+msgid "When creating a link, choose \"Cloak\" or \"Meta-Refresh\" as the redirect type. Standard 301/302/307 redirects cannot fire pixels."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2087
+msgid "Every time a visitor hits your cloaked link, the pixel fires before they reach the destination — adding them to your retargeting audience."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2095
+msgid "6. Password Protection & Expiring Links"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2098
+msgid "Password:"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2098
+msgid "Enter a password in the link editor. Visitors must enter the correct password before being redirected."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2099
+msgid "Expiry:"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2099
+msgid "Set an expiry date and time. Once expired, the link returns a 410 Gone message automatically. Ideal for flash sales and limited-time offers."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2107
+msgid "7. UTM Parameter Builder"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2110
+msgid "Add UTM parameters directly from the link editor — no manual URL editing required. Supported parameters:"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2123
+msgid "8. QR Code Generator"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2126
+msgid "Every short link has a QR Code automatically generated. Click the QR icon on any link row in the list to view and download the high-resolution PNG. Perfect for print materials, business cards, and posters."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2134
+msgid "9. CSV Import & Export"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2137
+msgid "Export:"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2137
+msgid "Go to Short Links → Tools → Export CSV to download all your links as a backup file."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2140
+msgid "Import:"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2140
+msgid "Go to Short Links → Import. Download the Sample CSV template to see the required column order, fill it in, then upload."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2143
+msgid "Column order: ID, Slug, Target URL, Title, Type, Group ID, Status, Is Nofollow, Is Sponsored, Forward Params, Is Tracking, Expire At, Password, Notes. Exported files also contain Created At, the UTM fields, Custom Domain and Routing Rules, and can be imported as they are."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2151
+msgid "10. Email Digest"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2154
+msgid "Receive an automated email summary of your link analytics on a daily, weekly, or monthly schedule."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2157
+msgid "Go to Settings → Reports."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2158
+msgid "Enable \"Email Digest\" and choose a frequency (Daily / Weekly / Monthly)."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2159
+msgid "Optionally set a send time and a list of recipient emails. If left blank, the site admin email is used."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2160
+msgid "Save Changes. The digest will be sent automatically via WordPress Cron."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2163
+msgid "The digest email includes: Total Clicks, Unique Clicks, Top 5 Links, Top 5 Referrers, and Device breakdown."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2174
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2180
+msgid "Is Nexura Short Links really 100% free?"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2181
+msgid "Yes. There is no Pro version, no feature lock, and no upsells. All features including Traffic Routing, Retargeting, Custom Domains, QR Codes, and CSV Import/Export are completely free and open-source."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2184
+msgid "Does it slow down my website?"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2185
+msgid "No. The redirect engine fires at priority 1 on template_redirect. It uses optimized indexed custom DB tables and has negligible impact on page load times."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2188
+msgid "Why is the country showing \"Unknown\" for some clicks?"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2189
+msgid "Country detection uses ip-api.com with a 24-hour transient cache per IP. Private/local IPs (like 127.0.0.1 on localhost) always return \"Unknown\". Cloudflare users get instant detection via the CF-IPCountry header."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2192
+msgid "How do I use retargeting pixels?"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2193
+msgid "Go to Settings → Display, enter your Facebook Pixel ID or Google Analytics Measurement ID. Then when creating a link, choose \"Cloak\" or \"Meta-Refresh\". Standard 301/302/307 redirects cannot fire pixels."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2196
+msgid "How do I make my Email Digest actually send?"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2197
+msgid "Email Digest uses WordPress Cron. Make sure WP-Cron is not disabled in wp-config.php. The digest only sends if at least 1 click was recorded during the period."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2200
+msgid "Can I block bot traffic from my analytics?"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2201
+msgid "Yes. Bot detection runs on every redirect. Known bots are redirected normally but their clicks are never logged."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2230
+msgid "Version"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2234
+msgid "License"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2237
+msgid "WordPress.org Support"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2238
+msgid "Rate the Plugin"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2247
+#: includes/Admin/class-admin-menu.php:2892
+msgid "Website Protected!"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2250
+msgid "Nexura Security is actively running. Your site is protected against malware and brute-force attacks."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2253
+#: includes/Admin/class-admin-menu.php:2902
+msgid "Monitoring Active"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2260
+#: includes/Admin/class-admin-menu.php:2921
+msgid "Activate Nexura Security"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2260
+#: includes/Admin/class-admin-menu.php:2925
+msgid "Install Nexura Security — Free"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2266
+#: includes/Admin/class-admin-menu.php:2911
+msgid "Site Not Protected"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2269
+msgid "Protect your site against malware and brute-force attacks with Nexura Security - 100% free."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2271
+msgid "Web Application Firewall (WAF)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2272
+msgid "Real-time Malware Scanning"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2273
+msgid "Login Protection & 2FA"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2276
+msgid "100% Free - No credit card needed"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2284
+msgid "Support & Donate"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2288
+msgid "Donate via bKash"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2293
+#: includes/Admin/class-admin-menu.php:2853
+msgid "WhatsApp Support"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2392
+msgid "Settings saved successfully."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2434
+msgid "General"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2440
+msgid "Display"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2443
+msgid "Reports"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2446
+msgid "Support"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2462
+msgid "Anonymise Clicks Data"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2477
+msgid "Remove Data on Uninstall"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2485
+msgid "Minimum Role"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2502
+msgid "Blocked IPs (Blacklist)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2534
+msgid "Link Prefix"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2545
+msgid "Default Slug Length"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2554
+msgid "Nofollow"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2601
+msgid "Select Custom Post Type(s)"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2632
+msgid "Where to display short URL?"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2652
+msgid "Auto create short link?"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2663
+msgid "Facebook Pixel ID"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2672
+msgid "Google Analytics ID"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2688
+msgid "How does Nexura Short Links get IPs?"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2709
+msgid "Enable Email Digest"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2721
+#: includes/Admin/class-admin-menu.php:2771
+msgid "Frequency"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2735
+msgid "Send Time"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2744
+msgid "Recipients"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2761
+#: includes/Admin/class-links-list-table.php:37
+msgid "Status"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2763
+msgid "Active"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2765
+msgid "Pending"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2767
+msgid "Inactive"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2775
+msgid "Last Sent"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2776
+msgid "Never"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2779
+msgid "Next Send"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2783
+msgid "Timezone"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2799
+msgid "Features & Usage Guide"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2800
+msgid "Nexura Short Links gives you complete control over URL shortening, redirects, QR codes, and link analytics. Create short links, track clicks, manage groups, and analyse your audience with ease."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2809
+msgid "Create & manage short URLs"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2810
+msgid "Go to the <strong>Links</strong> menu to create short URLs with custom slugs, set 301/302/307 redirects, add expiry dates, passwords, and nofollow/sponsored attributes."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2816
+msgid "Link Analytics"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2817
+msgid "Track every click in detail"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2818
+msgid "Visit the <strong>Dashboard</strong> to view detailed click analytics - country, device, browser, OS, and referrer - all displayed in beautiful, interactive charts."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2825
+msgid "Instant QR for every link"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2826
+msgid "Every short link automatically gets a downloadable QR code. Open any link and click the QR button to download a high-quality PNG ready for print or digital use."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2832
+msgid "Safe & Secure"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2833
+msgid "Protect from exploits"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2834
+msgid "Nexura Short Links is built securely with nonce verification, role-based access control, IP blacklisting, and proper data sanitisation on every input. Combine with <strong>Nexura Security</strong> for total protection."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2840
+msgid "Support the Development"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2842
+msgid "Nexura Short Links is a free, open-source plugin dedicated to giving you complete control over your WordPress links. If this plugin has saved you time, please consider supporting the author!"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2847
+msgid "☕ Donate via bKash"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2865
+msgid "Save Changes"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2898
+msgid "Congratulations!"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2899
+msgid "Nexura Security is actively running. Your website is protected against malware and brute-force attacks."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2917
+msgid "Protect Your Site"
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2918
+msgid "Your site is not protected. Install Nexura Security for free to guard against malware, brute-force attacks, and intrusions."
+msgstr ""
+
+#: includes/Admin/class-admin-menu.php:2928
+msgid "100% Free · No credit card needed"
+msgstr ""
+
+#: includes/Admin/class-email-digest.php:152
+msgid "Last 24 Hours"
+msgstr ""
+
+#: includes/Admin/class-email-digest.php:153
+msgid "Last 7 Days"
+msgstr ""
+
+#: includes/Admin/class-email-digest.php:154
+msgid "Last 30 Days"
+msgstr ""
+
+#: includes/Admin/class-email-digest.php:156
+msgid "Recent"
+msgstr ""
+
+#. translators: 1: site name, 2: period label
+#: includes/Admin/class-email-digest.php:159
+#, php-format
+msgid "[%1$s] Link Analytics Digest — %2$s"
+msgstr ""
+
+#: includes/Admin/class-email-digest.php:266
+msgid "Link Analytics Digest"
+msgstr ""
+
+#: includes/Admin/class-email-digest.php:291
+msgid "Top Links"
+msgstr ""
+
+#: includes/Admin/class-email-digest.php:294
+#: includes/Admin/class-links-list-table.php:38
+msgid "Link"
+msgstr ""
+
+#: includes/Admin/class-email-digest.php:295
+#: includes/Admin/class-links-list-table.php:32
+#: includes/Frontend/class-shortcodes.php:251
+msgid "Clicks"
+msgstr ""
+
+#: includes/Admin/class-email-digest.php:311
+msgid "Top Referrers"
+msgstr ""
+
+#: includes/Admin/class-email-digest.php:315
+msgid "Direct"
+msgstr ""
+
+#: includes/Admin/class-email-digest.php:324
+msgid "Devices"
+msgstr ""
+
+#: includes/Admin/class-email-digest.php:337
+msgid "View Full Dashboard"
+msgstr ""
+
+#. translators: 1: site name, 2: site URL
+#: includes/Admin/class-email-digest.php:348
+#, php-format
+msgid "Sent by Nexura Short Links on %1$s (%2$s)"
+msgstr ""
+
+#: includes/Admin/class-email-digest.php:354
+msgid "Manage digest settings"
+msgstr ""
+
+#: includes/Admin/class-groups-list-table.php:31
+msgid "Links Count"
+msgstr ""
+
+#: includes/Admin/class-groups-list-table.php:32
+msgid "Date"
+msgstr ""
+
+#: includes/Admin/class-groups-list-table.php:119
+#: includes/Admin/class-links-list-table.php:59
+msgid "Edit"
+msgstr ""
+
+#: includes/Admin/class-groups-list-table.php:120
+#: includes/Admin/class-links-list-table.php:64
+#: includes/Admin/class-links-list-table.php:180
+msgid "Delete"
+msgstr ""
+
+#: includes/Admin/class-links-list-table.php:33
+msgid "Redirect Type"
+msgstr ""
+
+#: includes/Admin/class-links-list-table.php:35
+msgid "Meta Info"
+msgstr ""
+
+#: includes/Admin/class-links-list-table.php:36
+msgid "Created On"
+msgstr ""
+
+#: includes/Admin/class-links-list-table.php:60
+msgid "Copy Short Link"
+msgstr ""
+
+#: includes/Admin/class-links-list-table.php:62
+msgid "Statistics"
+msgstr ""
+
+#: includes/Admin/class-links-list-table.php:63
+msgid "Preview"
+msgstr ""
+
+#: includes/Admin/class-links-list-table.php:65
+msgid "Reset Stats"
+msgstr ""
+
+#: includes/Admin/class-links-list-table.php:68
+msgid "(No title)"
+msgstr ""
+
+#: includes/Admin/class-links-list-table.php:84
+msgid "Copy Link"
+msgstr ""
+
+#: includes/Frontend/class-redirect-engine.php:60
+#: includes/Frontend/class-redirect-engine.php:60
+msgid "Access Denied"
+msgstr ""
+
+#: includes/Frontend/class-redirect-engine.php:65
+msgid "This link has expired."
+msgstr ""
+
+#: includes/Frontend/class-redirect-engine.php:65
+msgid "Link Expired"
+msgstr ""
+
+#: includes/Frontend/class-redirect-engine.php:273
+msgid "Incorrect password."
+msgstr ""
+
+#: includes/Frontend/class-redirect-engine.php:274
+msgid "Protected Link"
+msgstr ""
+
+#: includes/Frontend/class-redirect-engine.php:287
+msgid "Enter Password"
+msgstr ""
+
+#: includes/Frontend/class-redirect-engine.php:288
+msgid "This link is password protected."
+msgstr ""
+
+#: includes/Frontend/class-redirect-engine.php:291
+msgid "Password"
+msgstr ""
+
+#: includes/Frontend/class-redirect-engine.php:292
+msgid "Access Link"
+msgstr ""
+
+#: includes/Frontend/class-redirect-engine.php:303
+msgid "Loading..."
+msgstr ""
+
+#: includes/Frontend/class-redirect-engine.php:327
+msgid "Redirecting..."
+msgstr ""
+
+#: includes/Frontend/class-redirect-engine.php:344
+msgid "If you are not redirected automatically, follow this link:"
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:95
+msgid "Short Link:"
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:116
+msgid "Shorten Your Link"
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:125
+msgid "Success!"
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:126
+msgid "Your short link is:"
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:138
+msgid "Paste your long URL here..."
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:144
+msgid "Custom Alias (Optional)"
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:146
+msgid "Only logged in users can use custom aliases."
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:153
+msgid "Shorten URL"
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:161
+msgid "Want to manage your links or use custom aliases?"
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:164
+msgid "Login or Register"
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:226
+msgid "Please login to view your dashboard."
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:236
+msgid "Your Short Links"
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:240
+msgid "You have not created any links yet."
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:247
+msgid "Short Link"
+msgstr ""
+
+#: includes/Frontend/class-shortcodes.php:249
+msgid "Destination"
+msgstr ""

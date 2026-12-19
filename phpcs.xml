@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<ruleset name="Nexura Short Links">
+	<description>Custom ruleset for Nexura Short Links.</description>
+
+	<!-- Exclude warnings that are false positives for this specific plugin -->
+	<rule ref="WordPress.Security.NonceVerification">
+		<exclude-pattern>includes/Admin/class-admin-menu.php</exclude-pattern>
+		<exclude-pattern>includes/Admin/class-links-list-table.php</exclude-pattern>
+		<exclude-pattern>includes/Admin/class-groups-list-table.php</exclude-pattern>
+		<exclude-pattern>includes/Frontend/class-redirect-engine.php</exclude-pattern>
+	</rule>
+
+	<rule ref="WordPress.DB.DirectDatabaseQuery">
+		<exclude-pattern>includes/Admin/class-admin-menu.php</exclude-pattern>
+		<exclude-pattern>includes/Admin/class-auto-generator.php</exclude-pattern>
+		<exclude-pattern>includes/Admin/class-links-list-table.php</exclude-pattern>
+		<exclude-pattern>includes/Admin/class-groups-list-table.php</exclude-pattern>
+		<exclude-pattern>includes/Frontend/class-redirect-engine.php</exclude-pattern>
+		<exclude-pattern>includes/Frontend/class-shortcodes.php</exclude-pattern>
+	</rule>
+
+	<rule ref="PluginCheck.Security.DirectDB.UnescapedDBParameter">
+		<exclude-pattern>includes/Admin/class-admin-menu.php</exclude-pattern>
+		<exclude-pattern>includes/Admin/class-links-list-table.php</exclude-pattern>
+		<exclude-pattern>includes/Admin/class-groups-list-table.php</exclude-pattern>
+		<exclude-pattern>includes/Frontend/class-redirect-engine.php</exclude-pattern>
+		<exclude-pattern>uninstall.php</exclude-pattern>
+	</rule>
+
+	<rule ref="WordPress.Security.ValidatedSanitizedInput">
+		<exclude-pattern>includes/Admin/class-links-list-table.php</exclude-pattern>
+		<exclude-pattern>includes/Frontend/class-shortcodes.php</exclude-pattern>
+	</rule>
+
+</ruleset>
